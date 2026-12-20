@@ -19,7 +19,7 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
 > As of release 1.3.0 this mod allows the user to tweak weight reduction of rifle holster and capacity of the tool belt
 
 ### Additional Carrying Capacity Calculations 
-| Type of Clothing  | Type of pocket | Amount of additional weight |
+| Clothing Type  | Pocket Type | Extra Carry Weight |
 | ------------- | ------------- | ------------- |
 | Pants  | Regular Pocket  | 0.1Kg (per pocket)  |
 | Pants  | Cargo Pocket  | 0.15Kg (per pocket)  |
