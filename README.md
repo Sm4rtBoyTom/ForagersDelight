@@ -15,8 +15,8 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
  -  **Deer Clothing by [Jods-Its](https://github.com/Jods-Its/DeerClothing).**
  -  **Nomad's Expedition by [Maple-Sapling](https://github.com/Maple-Sapling/NomadsExpedition).**
  -  **Northfolk Clothing Pack by [Waltz](https://github.com/HAHAYOUDEAD/NorthfolkClothingPack).**
- -  **Clothing Expanded [MooseMeat](https://github.com/moosemeat817/ClothingExpanded).**
- - **Cougar Backpack  [BaltaZar](https://github.com/BaltaZar-7/CougarBackpack).**
+ -  **Clothing Expanded by [MooseMeat](https://github.com/moosemeat817/ClothingExpanded).**
+ - **Cougar Backpack by [BaltaZar](https://github.com/BaltaZar-7/CougarBackpack).**
 
 > [!NOTE]
 > As of release 1.3.0 this mod allows the user to tweak weight reduction of rifle holster and capacity of the tool belt
