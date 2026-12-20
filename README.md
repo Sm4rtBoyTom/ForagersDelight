@@ -1,4 +1,5 @@
-# Forager's Delight
+<img width="1920" height="1080" alt="Thumb_ForagersDelight" src="https://github.com/user-attachments/assets/14f1d55d-9fb8-49fb-9667-8d5da5b972cf" />
+
 
 Forager's Delight is a mod for [The Long Dark](https://www.thelongdark.com). 
 A video game developed by [Hinterland Games](https://hinterlandgames.com/).
