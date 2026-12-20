@@ -40,7 +40,7 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
 </details>
 
 -----
-## **Required Dependencies**
+### **Required Dependencies**
 
 #### For this mod to work, ensure you have installed the following mods below:
 
