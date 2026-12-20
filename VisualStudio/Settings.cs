@@ -262,12 +262,17 @@
         [Description("Resets all settings to Default. [Requires scene reload.]")]
         public bool ResetSettings = false;
 
-        protected override void OnChange(FieldInfo field, object? oldValue, object? newValue) => RefreshFields();
+        protected override void OnChange(FieldInfo field, object? oldValue, object? newValue)
+        {
+            CarryCapacityBuffManager.ApplyCarryCapacityBuff.RefreshBonus();
+            RefreshFields();
+        }
 
         protected override void OnConfirm()
         {
             ApplyReset();
             base.OnConfirm();
+            CarryCapacityBuffManager.ApplyCarryCapacityBuff.RefreshBonus();
             instance.ResetSettings = false;
             RefreshGUI();
         }
