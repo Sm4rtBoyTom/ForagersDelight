@@ -22,7 +22,7 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
 > As of release 1.3.0 this mod allows the user to tweak weight reduction of rifle holster and capacity of the tool belt
 
 ### Additional Carrying Capacity Calculations 
-| Clothing Type  | Pocket Type | Extra Carry Weight |
+| Clothing Type  | Pocket Type | Extra Carry Capactiy |
 | ------------- | ------------- | ------------- |
 | Pants  | Regular Pocket  | 0.1Kg (per pocket)  |
 | Pants  | Cargo Pocket  | 0.15Kg (per pocket)  |
@@ -39,8 +39,15 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
 
 </details>
 
+-----
+## **Required Dependencies**
+
+#### For this mod to work, ensure you have installed the following mods below:
+
+- **[ModSettings](https://github.com/DigitalzombieTLD/ModSettings/)**
+
 ### Installation
 
-- **Install [ModSettings](https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.0) and it's dependencies.**
-- **Drop the** **.dll** **file into your mods folder**.
-- **Enjoy**!
+- **Put all of the dependencies in your mods folder.**
+- **Download `Forager.s.Delight.dll` and paste it into your mods folder.**
+ - **Congratulations, you can now successfully launch the game, enjoy!**
