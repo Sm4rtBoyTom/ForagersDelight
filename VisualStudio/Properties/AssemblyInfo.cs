@@ -1,0 +1,6 @@
+﻿[assembly: AssemblyTitle("ForagersDelight")]
+[assembly: AssemblyCopyright("Sm4rtBoyTom")]
+[assembly: AssemblyVersion("1.4.0")]
+[assembly: AssemblyFileVersion("1.4.0")]
+[assembly: MelonInfo(typeof(ForagersDelightMod.Main), "ForagersDelight", "1.4.0", "Sm4rtBoyTom", null)]
+[assembly: MelonGame("Hinterland", "TheLongDark")]
