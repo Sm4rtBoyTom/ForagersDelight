@@ -10,7 +10,7 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
  **Mod allows for much more interesting clothing combination which would not be previously used and makes some less used clothing items more viable.**
 
  <details>
-  <summary>Images</summary>
+  <summary>Mod Showcase</summary>
  
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c73b3879-0918-4ce2-aa8d-0417461ed955" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/989ffe3c-9b80-4860-bcc6-31685f6432d2" />
