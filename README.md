@@ -53,3 +53,10 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).
 - **Put all of the dependencies in your mods folder.**
 - **Download `Forager.s.Delight.dll` and paste it into your mods folder.**
  - **Congratulations, you can now successfully launch the game, enjoy!**
+
+## **Contributions**
+### Big thanks to the wonderful TLD Modding community that helped me make all this possible.
+### Special thanks to:
+- [**Leatherneck**](https://github.com/leatherneck6017) - For improved mod performance.
+- [**Jods-Its**](https://github.com/Jods-Its) - For the thumbnail template.
+> Note: If you don't see your name in the contributors list and wish to be mentioned, please let me know via DM on Discord.
