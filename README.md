@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Thumb_ForagersDelight" src="https://github.com/user-attachments/assets/bdfae0ec-d3df-4f84-9116-acbd35b935b5" />
+<img width="1920" height="1080" alt="Thumb_ForagerDelight" src="https://github.com/user-attachments/assets/214942d6-6ee4-46f4-90bd-fa66a6ea8e83" />
 
   -----
 > Forager's Delight is a mod for [The Long Dark](https://www.thelongdark.com). 
